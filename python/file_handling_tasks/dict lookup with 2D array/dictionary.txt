@@ -1,0 +1,51 @@
+python:A powerful programming language
+variable:A named value that can change
+loop:A structure that repeats code
+function:A block of reusable code
+class:A blueprint for creating objects
+object:An instance of a class
+string:A sequence of characters
+integer:A whole number
+float:A number with a decimal point
+boolean:A value that is True or False
+list:A collection of ordered items
+tuple:A collection of ordered, unchangeable items
+dictionary:A collection of key-value pairs
+array:A data structure that stores multiple values
+index:The position of an item in a list
+slice:A portion of a list or string
+operator:A symbol that performs a calculation
+condition:A statement that is True or False
+if:A keyword for conditional execution
+else:Runs when an if condition is False
+elif:Used to test additional conditions
+while:Repeats code while a condition is True
+for:Repeats code a specific number of times
+break:Stops a loop early
+continue:Skips the rest of the current loop
+return:Sends a value back from a function
+import:Brings in a module for use
+module:A file that contains Python code
+library:A collection of useful functions and modules
+syntax:The rules for writing code
+error:A problem that prevents a program from running
+debugging:The process of finding and fixing errors
+comment:Text in code ignored by the computer
+indentation:The spaces that define code blocks in Python
+recursion:A function calling itself
+algorithm:A step-by-step method to solve a problem
+parameter:A variable passed into a function
+argument:A value given to a function when called
+input:Data provided by the user
+output:Information displayed to the user
+exception:An error that can be handled by code
+try:Used to test code for errors
+except:Handles errors in a try block
+file:A location where data is stored
+open:Used to access a file in Python
+read:Get contents from a file
+write:Add or change contents in a file
+append:Add data to the end of a file
+close:Stops access to a file
+import:Bring a module into a program
+package:A collection of modules grouped together

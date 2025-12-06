@@ -1,0 +1,5 @@
+walk the dog,done
+wash dishes,not done
+homework,done
+laundry,not done
+hoover,not done

@@ -1,0 +1,3 @@
+A device that processes data and carries out instructions given by a program,Computer
+A step-by-step procedure for solving a problem,Algorithm
+A named location in memory used to store data,Variable

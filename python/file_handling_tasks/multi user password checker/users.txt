@@ -1,0 +1,3 @@
+alice,secret123
+bob,pythonrocks
+charlie,password1

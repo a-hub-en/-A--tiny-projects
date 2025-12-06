@@ -1,0 +1,2 @@
+mode=CtoF
+value=30
